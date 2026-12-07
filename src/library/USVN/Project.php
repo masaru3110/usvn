@@ -87,6 +87,9 @@ class USVN_Project
 					//USVN_ConsoleUtils::runCmdCaptureMessage("chmod g+s $escape_path/*/db && find $escape_path/*/db -type d ! -perm -g=s | xargs chmod g+s", $return);
 					//@USVN_DirectoryUtils::chmodRecursive($path.'/db', intval($mod, 8));
 				}
+
+        @file_put_contents($path.'/hooks/pre-revprop-change', "#!/bin/sh\nexit 0");
+        @chmod($path.'/hooks/pre-revprop-change', 0750);
 				
 			} else {
 				$message = "One of these repository's subfolders is a subversion repository.";
