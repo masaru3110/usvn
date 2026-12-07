@@ -552,6 +552,10 @@ msgid "Project's information"
 msgstr "プロジェクト情報"
 
 #: ../../../www//views/projectadmin/form.phtml:35
+msgid "Create group for project:"
+msgstr "プロジェクトのグループを作成する:"
+
+#: ../../../www//views/projectadmin/form.phtml:36
 msgid "Add me to project group:"
 msgstr "自分のアカウントをプロジェクトのグループに追加する:"
 
